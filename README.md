@@ -1,7 +1,7 @@
 # STM32-Development-Board
 STM32F411 Custom Development Board
 
-1. Project Overview
+1**. Project Overview**
 
 Design and development of a custom STM32F411-based development board using KiCad 9.0.
 
