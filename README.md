@@ -1,11 +1,11 @@
 # STM32-Development-Board
 STM32F411 Custom Development Board
 
-1**. Project Overview**
+1. Project Overview
 
 Design and development of a custom STM32F411-based development board using KiCad 9.0.
 
-2. Hardware Design
+2. Hardware Features
 
 - STM32F411 microcontroller
 - USB Type-C interface
@@ -23,8 +23,7 @@ Design and development of a custom STM32F411-based development board using KiCad
 
 - KiCad_Design: Schematic, PCB and project files
 - Gerber_Files: PCB manufacturing outputs
-- Drill_Files: PCB drill data
-- PCB_Images: Schematic and PCB screenshots
+- PCB_Images:  PCB screenshots
 
 5. Project Status
 
